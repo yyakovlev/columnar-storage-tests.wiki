@@ -8,9 +8,9 @@ https://code.visualstudio.com/docs/java/java-spring-boot
 
 * Install VS Code - Java Pack https://code.visualstudio.com/docs/languages/java#_install-visual-studio-code-for-java
 * Add extensions:
-* * Spring Boot Extension Pack
-* * IntelliJ IDEA Keybindings
-* * Lombok Annotations Support
+    * Spring Boot Extension Pack
+    * IntelliJ IDEA Keybindings
+    * Lombok Annotations Support
 
 
 ## User experience hints
