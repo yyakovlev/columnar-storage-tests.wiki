@@ -1,6 +1,6 @@
 # Notes / experience in using VS Code for Spring Boot Java projects
 
-##Links
+## Links
 
 https://code.visualstudio.com/docs/java/java-spring-boot
 
@@ -15,30 +15,30 @@ https://code.visualstudio.com/docs/java/java-spring-boot
 
 ## User experience hints
 
-Open a maven project from filesystem
+### Open a maven project from filesystem
 
    File -> Open folder -> select folder with root pom.xml
 
-Enable auto save
+### Enable auto save
 
   File -> Auto Save
 
-Build Java projects in current workspace
+### Build Java projects in current workspace
 
-    Java projects tab -> "hammer/screwdriver" icon
+    "Java projects" tab -> "hammer/screwdriver" icon
 
-Run maven goals
+### Run maven goals
 
-   Maven tab -> select maven module -> lifecycle -> select goal -> "run" button
+   "Maven" tab -> select maven module -> lifecycle -> select goal -> "run" button
 
-Create run configuration
+### Create run/debug configuration
 
 https://code.visualstudio.com/docs/editor/debugging#_launch-configurations
 
    Add launch.json to your project
    Your run configuration may be represented by a json snippet.
    Press Ctrl+Space to see all available fields.
-
+```
 {"version": "0.2.0",
 "configurations": [
     {
@@ -52,11 +52,19 @@ https://code.visualstudio.com/docs/editor/debugging#_launch-configurations
         "args": ["someArg"]
     }
 ]}
+```
 
-Highlight current file in left panel tree 
+### Run and debug application
+    * For Spring Boot application
+    Select 'Spring' icon (screw sign), then Spring  Boot dashboard, then your application -> run icon or debug icon
+    * For generic Java application
+    Select run config (invoke that screen via Shift-Alt-F9)
+    Press Shift-F9 (Run without debugging) or F5 (Start debugging)
+
+### Highlight current file in left panel tree 
 
    Right click on file's tab -> Reveal in explorer view
 
-Import class
+### Insert Java import statement for a class
    Alt-Enter
 
