@@ -20,6 +20,8 @@ VS Code for Java Spring Boot: https://code.visualstudio.com/docs/java/java-sprin
 
 ### Open a maven project from filesystem
 
+https://code.visualstudio.com/docs/java/java-project
+
    File -> Open folder -> select folder with root pom.xml
 
 ### Enable auto save
@@ -27,6 +29,8 @@ VS Code for Java Spring Boot: https://code.visualstudio.com/docs/java/java-sprin
   File -> Auto Save
 
 ### Build Java projects in current workspace
+
+https://code.visualstudio.com/docs/java/java-project
 
    "Java" left/bottom tab -> "screwdriver" icon    
 
@@ -36,12 +40,18 @@ VS Code for Java Spring Boot: https://code.visualstudio.com/docs/java/java-sprin
 
 ### Create a new class and add to source control
 
+#### File Explorer way
+
 https://code.visualstudio.com/docs/java/java-editing
 
 In VSCode File Explorer project tree, select "+" sign and enter filename ending with .java. Empty class contents will be generated automatically (but have to wait --)  ). You will even be able to select : class, interface, enum, ... 
 
 By default, the file won't be added to git. Go to "Source Control" section , "Changes", find your new file and press "+" sign ("Stage changes).
 Then enter commit message, use 'V' button to commit, then "..." menu item tu push.
+
+#### Java Projects view way
+
+Go to "Java Projects" left/down tab, browse your project to the desired location and use "+" sign to add a class
 
 ### Create a new file and add to source control
 
