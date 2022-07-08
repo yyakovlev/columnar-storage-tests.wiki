@@ -123,10 +123,15 @@ Example (all contents auto-generated besides vmArgs):
 
 ### Working with Git
 
+https://code.visualstudio.com/docs/editor/versioncontrol
+
 Your current changes will be listed on "Source Control" section (select "Branch" icon on left panel or press Ctrl-Shift-G)
 It will be grouped as "Staged changes" (changes added to source control) and "Changes" (both added and not).
 By clicking on a file, you will see diff (side-by-side).
 You have the git actions menu bound to "..." icon.
+
+GitLens extension provides a number of other left/down tabs: 
+commits, file history, branches, remotes, stashes, worktrees, search&compare
 
 
 
