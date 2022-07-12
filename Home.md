@@ -1,4 +1,4 @@
-# Notes / experience in using VS Code for Spring Boot Java projects
+# Notes / experience in using VS Code (locally installed) for Spring Boot Java projects
 
 ## Links
 
@@ -14,6 +14,7 @@ VS Code for Java Spring Boot: https://code.visualstudio.com/docs/java/java-sprin
     * IntelliJ IDEA Keybindings
     * Lombok Annotations Support
     * GitLens - git supercharged
+    * TODO more
 
 
 ## User experience hints
@@ -55,7 +56,7 @@ Go to "Java Projects" left/down tab, browse your project to the desired location
 
 ### Create a new file and add to source control
 
-In VSCode File Explorer project tree, select "+" sign and enter filename
+In VSCode File Explorer project tree, select "+" sign and enter filename. 
 
 ### Run and debug application
 
@@ -143,9 +144,6 @@ You have the git actions menu bound to "..." icon.
 GitLens extension provides a number of other left/down tabs: 
 commits, file history, branches, remotes, stashes, worktrees, search&compare
 
-
-
-   
     
 ### Highlight current file in left panel tree 
 
