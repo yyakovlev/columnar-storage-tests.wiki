@@ -48,7 +48,8 @@ https://code.visualstudio.com/docs/java/java-editing
 In VSCode File Explorer project tree, select "+" sign and enter filename ending with .java. Empty class contents will be generated automatically (but have to wait --)  ). You will even be able to select : class, interface, enum, ... 
 
 By default, the file won't be added to git. Go to "Source Control" section , "Changes", find your new file and press "+" sign ("Stage changes).
-Then enter commit message, use 'V' button to commit, then "..." menu item tu push.
+Then enter commit message, use 'V' button to commit, then "..." menu item to push.
+To browse previous commit messages, use UP and DOWN arrow keys, or Alt-UP / Alt-DOWN to navigate to first / last known commit message.
 
 #### Java Projects view way
 
@@ -136,11 +137,15 @@ Example (all contents auto-generated besides vmArgs):
 
 https://code.visualstudio.com/docs/editor/versioncontrol
 
+#### Changing code
 Your current changes will be listed on "Source Control" section (select "Branch" icon on left panel or press Ctrl-Shift-G)
 It will be grouped as "Staged changes" (changes added to source control) and "Changes" (both added and not).
 By clicking on a file, you will see diff (side-by-side).
 You have the git actions menu bound to "..." icon.
 
+**Warning:** VS Code does not stage your changes by default. You'll have to do it using '+' sign manually.
+
+#### Useful extensions
 GitLens extension provides a number of other left/down tabs: 
 commits, file history, branches, remotes, stashes, worktrees, search&compare
 
